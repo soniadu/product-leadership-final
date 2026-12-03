@@ -12,7 +12,7 @@
 >
 > **Hard no 1:** Refresh the web UI (feedback: “looks outdated” from prospects): UI is not the root cause for the gap between project and finance teams using the platform and the frontline workers, rather functionality and complexity.
 >
-> **Hard no 2:** Build an offline-first mobile experience for job sites with poor connectivity: This would rather come after we build a mobile experience for those with proper connectivity, and includes different considerations that could prove to be high effort.
+> **Hard no 2:** Build an automated compliance checklist generator: The first goal is to reduce churn rather than create new features and utilize more resources to continuously focus on gaining more customers
 >
 > **Hard no 3:** Add AI-assisted RFI (Request for Information) drafting: This doesn't seem to help reduce churn by tackling the key issues discovered, it rather feels like a 'delight' factor.
 

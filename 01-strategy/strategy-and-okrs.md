@@ -6,9 +6,9 @@
 
 | Question | Your choice |
 |---|---|
-| **Winning aspiration** | Project managers, finance teams and the field teams populate related data in the same place for a single source of truth so no information is fragmented and lost. |
+| **Winning aspiration** | Frontline and management teams use the same platform for all their needs. |
 | **Where to play** | Large construction enterprises that need to receive updates from their frontline teams for their complex analysis and planning. |
-| **How to win** | A connected system for multi-site coordination and complex project management that is fed from field data without need for fragmented workflows and apps. |
+| **How to win** | Build a photo and annotation tool to connect field teams to complex project management in the platform, eliminating fragmented workflows. |
 | **Capabilities required** | Simple mobile capabilities with camera and chat/comment capabilities, ability to access chats and images to tie updates to complex project data. Free or low cost addition |
 | **Management systems** | Reduction in churn and monthly number of chats and images sent on mobile in app |
 

@@ -10,9 +10,9 @@
 
 ## 2. The assumptions, ranked
 
-1. Churn is driven by the field gap and frontline team members utilize the new tool at a rate of 50% or higher.
-2. Annual churn for all accounts holds at 12% and does not drastically change due to other reasons.
-3. Average contract value from Standard to Enterprise remains $28,000 per year and a retained account keeps its full value.
+1. Churn is driven by the field gap. Need exit interviews as evidence.
+2. Customers pay their entire $28,000 per year upfront
+3. 12% enterprise customer churn is expanded to consider it as the churn for all accounts, and this rate remains stable.
 
 ## 3. The expected return
 

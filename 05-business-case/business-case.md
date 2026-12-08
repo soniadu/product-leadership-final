@@ -6,7 +6,7 @@
 
 ## 1. The strategic bet
 
-> This feature available in the platform will reduce all customer churn by 14% (from 12% to 10.32%) in 6 months.
+> Building a photo markup and annotation tool for field teams will reduce churn by 14% (based off of protecting the $25-50M customer base) in 6 months.
 
 ## 2. The assumptions, ranked
 
